@@ -128,7 +128,7 @@ authors:
     given-names: Singa
 date-released: 2026
 version: 1.0
-repository-code: https://github.com/yourusername/forest-cover-loss-gis-project
+repository-code: https://github.com/csinga/Forest-Cover-Loss-Analysis-GIS-Project/tree/main
 
 ## Author
 
