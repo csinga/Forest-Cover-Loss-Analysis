@@ -122,11 +122,13 @@ Run scripts in order:
 
 ## Suggested Citation
 
-If you use this workflow or adapt it for your own AOIs, cite as:
-
-**Cedric.** Forest Cover Loss Analysis (AOI 1 & AOI 2). GitHub repository.
-
-(You can also use `CITATION.cff` for standard citation formats.)
+If you use this workflow, please cite it as below.
+authors:
+  - family-names: Cedric
+    given-names: Singa
+date-released: 2026
+version: 1.0
+repository-code: https://github.com/yourusername/forest-cover-loss-aoi1-aoi2
 
 ## Author
 
