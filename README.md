@@ -128,7 +128,7 @@ authors:
     given-names: Singa
 date-released: 2026
 version: 1.0
-repository-code: https://github.com/yourusername/forest-cover-loss-aoi1-aoi2
+repository-code: https://github.com/yourusername/forest-cover-loss
 
 ## Author
 
